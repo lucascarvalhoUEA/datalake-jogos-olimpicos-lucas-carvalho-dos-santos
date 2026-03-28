@@ -1,0 +1,39 @@
+{
+    "dataset_name": "olympics_paris2024_bronze",
+    "description": "Normalized Paris 2024 data",
+    "columns": [
+        {
+            "name": "year",
+            "type": "int64"
+        },
+        {
+            "name": "edition",
+            "type": "str"
+        },
+        {
+            "name": "country_noc",
+            "type": "str"
+        },
+        {
+            "name": "country",
+            "type": "str"
+        },
+        {
+            "name": "gold",
+            "type": "int64"
+        },
+        {
+            "name": "silver",
+            "type": "int64"
+        },
+        {
+            "name": "bronze",
+            "type": "int64"
+        },
+        {
+            "name": "total",
+            "type": "int64"
+        }
+    ],
+    "notes": ""
+}

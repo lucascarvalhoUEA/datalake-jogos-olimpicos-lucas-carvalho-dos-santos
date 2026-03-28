@@ -1,0 +1,27 @@
+{
+    "dataset_name": "atletas_por_sexo",
+    "description": "Atletas por sexo 1896-2024",
+    "columns": [
+        {
+            "name": "athlete_id",
+            "type": "int64"
+        },
+        {
+            "name": "name",
+            "type": "str"
+        },
+        {
+            "name": "sex",
+            "type": "str"
+        },
+        {
+            "name": "country_noc",
+            "type": "str"
+        },
+        {
+            "name": "edition",
+            "type": "str"
+        }
+    ],
+    "notes": ""
+}

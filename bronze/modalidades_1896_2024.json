@@ -1,0 +1,31 @@
+{
+    "dataset_name": "modalidades_1896_2024",
+    "description": "Modalidades e Eventos participados 1896-2024",
+    "columns": [
+        {
+            "name": "edition",
+            "type": "str"
+        },
+        {
+            "name": "sport",
+            "type": "str"
+        },
+        {
+            "name": "event",
+            "type": "str"
+        },
+        {
+            "name": "athlete_id",
+            "type": "int64"
+        },
+        {
+            "name": "medal",
+            "type": "str"
+        },
+        {
+            "name": "year",
+            "type": "float64"
+        }
+    ],
+    "notes": ""
+}
