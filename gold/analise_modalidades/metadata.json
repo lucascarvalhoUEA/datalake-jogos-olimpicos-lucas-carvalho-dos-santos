@@ -1,0 +1,26 @@
+{
+    "dataset_name": "modalidades_summary",
+    "description": "Distribui\u00e7\u00e3o de medalhas por esportes ao longo da hist\u00f3ria.",
+    "columns": [
+        {
+            "name": "sport",
+            "type": "str"
+        },
+        {
+            "name": "Bronze",
+            "type": "int64"
+        },
+        {
+            "name": "Gold",
+            "type": "int64"
+        },
+        {
+            "name": "Silver",
+            "type": "int64"
+        },
+        {
+            "name": "Total Medals",
+            "type": "int64"
+        }
+    ]
+}

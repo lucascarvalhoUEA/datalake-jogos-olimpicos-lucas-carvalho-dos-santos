@@ -1,0 +1,30 @@
+{
+    "dataset_name": "medalhas_summary_gold",
+    "description": "Aggregated total medals per country 1896-2024.",
+    "columns": [
+        {
+            "name": "country_noc",
+            "type": "str"
+        },
+        {
+            "name": "country",
+            "type": "str"
+        },
+        {
+            "name": "gold",
+            "type": "int64"
+        },
+        {
+            "name": "silver",
+            "type": "int64"
+        },
+        {
+            "name": "bronze",
+            "type": "int64"
+        },
+        {
+            "name": "total",
+            "type": "int64"
+        }
+    ]
+}

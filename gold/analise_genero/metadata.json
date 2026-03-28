@@ -1,0 +1,18 @@
+{
+    "dataset_name": "genero_summary",
+    "description": "Evolu\u00e7\u00e3o da participa\u00e7\u00e3o hist\u00f3rica por g\u00eanero nas Olimp\u00edadas (1896 - 2024).",
+    "columns": [
+        {
+            "name": "year",
+            "type": "float64"
+        },
+        {
+            "name": "Female",
+            "type": "int64"
+        },
+        {
+            "name": "Male",
+            "type": "int64"
+        }
+    ]
+}
