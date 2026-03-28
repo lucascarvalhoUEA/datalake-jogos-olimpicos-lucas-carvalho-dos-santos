@@ -1,0 +1,16 @@
+{
+  "dataset_name": "olympics_paris2024",
+  "source": "Kaggle / Olympics Official",
+  "description": "Paris 2024 Olympic Summer Games medal tally by country.",
+  "columns": [
+    {"name": "country_code", "type": "string", "description": "National Olympic Committee code"},
+    {"name": "country", "type": "string", "description": "Short country name"},
+    {"name": "country_long", "type": "string", "description": "Long or official country name"},
+    {"name": "Gold Medal", "type": "integer", "description": "Number of gold medals"},
+    {"name": "Silver Medal", "type": "integer", "description": "Number of silver medals"},
+    {"name": "Bronze Medal", "type": "integer", "description": "Number of bronze medals"},
+    {"name": "Total", "type": "integer", "description": "Total number of medals"}
+  ],
+  "collection_date": "2026-03-28",
+  "notes": "Raw dataset extracted from olympic-games-analysis folder."
+}

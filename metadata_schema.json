@@ -1,0 +1,77 @@
+{
+  "catalog_name": "Olympic Games Data Lake Catalog",
+  "version": "1.0",
+  "owner": "Data Engineering Team",
+  "metadata_schema": {
+    "type": "object",
+    "properties": {
+      "dataset_name": {
+        "type": "string",
+        "description": "The logical name of the dataset"
+      },
+      "source": {
+        "type": "string",
+        "description": "Origin of the raw data"
+      },
+      "description": {
+        "type": "string",
+        "description": "Brief explanation of what the dataset contains"
+      },
+      "columns": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Column name"
+            },
+            "type": {
+              "type": "string",
+              "description": "Data type of the column (e.g., integer, string, object, float64)"
+            },
+            "description": {
+              "type": "string",
+              "description": "What the column represents (optional)"
+            }
+          },
+          "required": [
+            "name",
+            "type"
+          ]
+        }
+      },
+      "collection_date": {
+        "type": "string",
+        "format": "date",
+        "description": "Date when the dataset was initially ingested or created"
+      },
+      "notes": {
+        "type": "string",
+        "description": "Additional context or generation method for this particular stage in the Pipeline"
+      }
+    },
+    "required": [
+      "dataset_name",
+      "description",
+      "columns"
+    ]
+  },
+  "layers": [
+    {
+      "name": "raw",
+      "format": "csv",
+      "description": "Raw data extracted directly from external sources. Should contain .json metadata companions."
+    },
+    {
+      "name": "bronze",
+      "format": "parquet",
+      "description": "Cleaned, standardized schemas. Joins operations occur here. Storage strictly in .parquet. Companion .json metadata required."
+    },
+    {
+      "name": "gold",
+      "format": "csv | parquet",
+      "description": "Business level aggregations, notebooks (.ipynb) and Data Viz (.png). Companion .json metadatas."
+    }
+  ]
+}

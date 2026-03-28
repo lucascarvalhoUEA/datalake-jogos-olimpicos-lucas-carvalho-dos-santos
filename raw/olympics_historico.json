@@ -1,0 +1,18 @@
+{
+  "dataset_name": "olympics_historico",
+  "source": "Kaggle / Olympedia",
+  "description": "Historical medal tally by country and edition from 1896 to 2022.",
+  "columns": [
+    {"name": "year", "type": "integer", "description": "Year of the Olympic Games"},
+    {"name": "edition", "type": "string", "description": "Name of the edition"},
+    {"name": "edition_id", "type": "integer", "description": "Unique identifier for the edition"},
+    {"name": "country", "type": "string", "description": "Country name"},
+    {"name": "country_noc", "type": "string", "description": "National Olympic Committee code"},
+    {"name": "gold", "type": "integer", "description": "Number of gold medals"},
+    {"name": "silver", "type": "integer", "description": "Number of silver medals"},
+    {"name": "bronze", "type": "integer", "description": "Number of bronze medals"},
+    {"name": "total", "type": "integer", "description": "Total number of medals"}
+  ],
+  "collection_date": "2026-03-28",
+  "notes": "Raw dataset extracted from olympic-games-analysis folder."
+}
